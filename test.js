@@ -56,13 +56,13 @@ else{
 }
 
 // select weather
-const select=document.querySelector("select");
+const selectweather=document.querySelector("#weather");
 const para=document.querySelector("p");
 
-select.addEventListener("change", setWeather);
+selectweather.addEventListener("change", setWeather);
 
 function setWeather() {
-    const choice=select.value;
+    const choice=selectweather.value;
 
     if(choice === "sunny") {
 para.textContent=
@@ -83,4 +83,23 @@ para.textContent=
     else{
         para.textContent = "";
     }
+}
+
+const themeselect=document.querySelector("#theme");
+const html = document.querySelector("html");
+const body = document.querySelector("body");
+
+themeselect.addEventListener("change", update);
+function update() {
+    const choice = themeselect.value;
+ 
+
+    const bgcolor = choice === "night" ? "rgb(14, 2, 37)" : " #f8fae1";
+    const textcolor = choice === "night" ?  " #cbb9fb" :  "rgb(45, 80, 54)" ;
+    const brdcolor = choice === "night" ? "rgb(37, 77, 47)" : "rgb(220, 255, 178)";
+
+       html.style.backgroundColor = bgcolor;
+    html.style.color = textcolor;
+    body.style.border = "50px dashed";
+    body.style.borderColor = brdcolor;
 }

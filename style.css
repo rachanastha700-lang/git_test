@@ -1,7 +1,6 @@
-body
+/*body
 {
 font-family: Arial, sans-serif;
-    background: #e5f3ff;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -12,7 +11,7 @@ font-family: Arial, sans-serif;
 }
 
 
-label,#weather{
+label,#weather,#theme{
       font-size: 16px;
     background-color: rgb(174, 227, 241);
     padding:22px;
@@ -28,7 +27,7 @@ select:hover {
      outline: 2px solid #ffbafd; 
 }
 
-/* Paragraph styling */
+/* Paragraph styling
 p {
     margin-top: 20px;
     font-size: 16px;
@@ -36,4 +35,13 @@ p {
     max-width: 500px;
     text-align: center;
     line-height: 1.5;
+}
+
+h1{
+        margin-top: 20px;
+    font-size: 16px;
+    color: #46a370;
+    max-width: 500px;
+    text-align:center;
+    line-height: 2;
 }

@@ -5,18 +5,83 @@
     <meta name="viewport" content="width=device-width">
     <title>Apply JavaScript example</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+  body
+{
+font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+label,select{
+  align-items: center;
+    justify-content: center;
+}
+
+label{
+      font-size: 16px;
+    padding:20px;
+    border: 2px solid rgb(144, 184, 144);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+select{
+   font-size: 10px;
+    padding:6px;
+    border: 2px solid rgb(144, 184, 144);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+select:hover {
+    cursor: pointer;
+     outline: 2px solid #ffbafd; 
+}
+
+/* Paragraph styling */
+p {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #46a370;
+    max-width: 500px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+h1{
+        margin-top: 20px;
+    font-size: 16px;
+    color: #46a370;
+    max-width: 500px;
+    text-align:center;
+    line-height: 2;
+}
+    </style>
   </head>
   <body>
     <label for="weather">Select the weather type: </label>
     <select id ="weather">
-      <option value="">--Make a choice--</opt>
-      <option value="sunny">Sunny</opt>
-      <option value="rainy">Rainy</option>
-      <option value="snowing">Snowing</option>
-      <option value="overcast">Overcast</option>
+      <option value="" class="one">--Make a choice--</option>
+      <option value="sunny" class="one">Sunny</option>
+      <option value="rainy" class="one">Rainy</option>
+      <option value="snowing" class="one">Snowing</option>
+      <option value="overcast" class="one">Overcast</option>
     </select>
     <p></p>
+
+    <label for="theme">Select your theme: </label>
+    <select id="theme">
+      <option value="">--Make a choice--</option>
+      <option value="night">`Night`</option>
+      <option value="day">`Day`</option>
+    </select>
+    <h1>This is a relaxing website</h1>
     <script type="module" src="test.js"></script>
-</script>
   </body>
 </html>
