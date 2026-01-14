@@ -1,0 +1,39 @@
+body
+{
+font-family: Arial, sans-serif;
+    background: #e5f3ff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+
+label,#weather{
+      font-size: 16px;
+    background-color: rgb(174, 227, 241);
+    padding:22px;
+    border: 2px solid rgb(144, 184, 144);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+select:hover {
+    cursor: pointer;
+     outline: 2px solid #ffbafd; 
+}
+
+/* Paragraph styling */
+p {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #46a370;
+    max-width: 500px;
+    text-align: center;
+    line-height: 1.5;
+}

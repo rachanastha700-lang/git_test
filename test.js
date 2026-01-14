@@ -1,81 +1,86 @@
-// Topic: Strings
-const string="Consistency is key";
-console.log(string);
-const badstring=string;
-console.log(badstring);
+// 0 == false is true because == converts type before comparing
+// 0 === false is false cuz === does NO type conversion
+// null == undefined is trueee!! yes 
+//  *null == 0 is false and null>0 is false
+// null >= 0 is true 🤡 yahhhh..... bcoz < >
+//      does type conversion but == doesnot in case of null and undefined only
+// Don’t use comparisons >= > < <= with a variable which
+//     may be null/undefined, unless you’re really sure 
+//     of what you’re doing. If a variable can have these values,
+//     check for them separately.
 
-const backtick=`backticks are oK`;
-console.log(backtick);
-const singquote='single quotes are ok too';
-console.log(singquote);
+// 5 > 4   -->true 
+// "apple" > "pineapple"  --> false
+//"2" > "12"   --> false X this is true only unicode is compared since both are strings
+// undefined == null   -->true 
+// undefined === null  -->false
+// null == "\n0\n"  -->true X this is false since == cant convert null so 0 and null become separate types making this statement false
+// null === +"\n0\n"  -->false
 
-console.log(`${backtick} and ${singquote}`);
+// LOGICAL OPERATORS
+// OR || AND && NOT ! Nullish Coalescing ??
+// *OR || chooses the 1st Truthly value
+/*let firstName = "";
+let lastName = "";
+let nickName = "SuperCoder";
 
-combine=`${backtick}, ${singquote}`;
-console.log(combine);
+alert( firstName || lastName || nickName ||
+ "Anonymous"); // --> SuperCoder  
+ // *AND && chooses the first Falsy value
+ alert( firstName && lastName && nickName &&
+ "Anonymous"); // --> ""    */
+ 
+let username = prompt("Who's There?");
+if (username==="admin"){
+ let password = prompt("ENTER THE PASSWORD");
+ if (password===" ")
+ {
+    alert("Cancelled");
 
-console.log(backtick + " and also " + singquote);
-console.log(backtick.concat(" and aLso ", singquote));
+ }
+ else if(password==="TheMaster")
+ {
+    alert("Welcome!");
+ }
+ else {
+    alert("wrong password");
+ }
 
-const song=`mesmerizer`;
-const score=9.78;
-const maxscore=10;
-console.log(`i really like the song ${song}, i give it a score of ${(score/maxscore)*100}% ! !`);
+}
+else if (username===" " || username === null)
+{
+    alert("Canceled");
+}
+else{
+    alert("I Don't Know You");
+}
 
-// problem with quotation marks
-const goodQuotes1 = 'She said "I think so!"'; 
-const goodQuotes2 = `She said "I'm not going in there!"`;
-const bigmouth = 'I\'ve got no right to take my place…';
-console.log(bigmouth);
+// select weather
+const select=document.querySelector("select");
+const para=document.querySelector("p");
 
-const num=123;
-const convert=String(num);
-console.log(convert);
+select.addEventListener("change", setWeather);
 
-const str="123cm";
-const convertt=Number(str);
-console.log(typeof(convertt));
-console.log(convertt);
+function setWeather() {
+    const choice=select.value;
 
-let text="a character"; // charater counting is 0,1,2,3,4,5,6,7...
-console.log(text.charAt(3));
-console.log(text.charCodeAt(3));
-console.log(text.codePointAt(3));
-console.log(text.at(3));
-console.log(text[0]);
-console.log(text.slice(2,7));
-console.log(text.slice(2));
-console.log(text.slice(-9));
-console.log(text.substring(2,5)); // substring() is similar to slice() but substring takes -ve numbers as 0 position
-console.log(text.toUpperCase());
-console.log(text.isWellFormed()); //-->true
-console.log(text.trim()); // removes gap in front and at the back of the string
-console.log(text.trimStart());
-console.log(text.trimEnd());
-let text2 = "5";
-let padded = text2.padStart(4,"0");
-console.log(padded);
-let paddedend = text2.padEnd(4,0);
-console.log(paddedend);
-
-//repeat
-let repeat=`hello world`;
-console.log(repeat.repeat(2));
-
-//replace
-let replacetext = "i am happy";
-console.log(replacetext);
-console.log(replacetext.replace("happy", "sad")); // only replaces the first match
-let test="please visit Microsoft";
-console.log(test.replace(/MICROSOFT/i, "W3School")); // putting /i flag(insensitive) replaces case insensitive like caapital letters not working in this case
-let test2= "i like ramen,ramen and ramen";
-console.log(test2.replace(/ramen/g, "icecream")); // flag /g replaces all matches
-console.log(test2.replaceAll("ramen","udon")); // or u can use replaceAll
-
-let arr = "a,b,c|d,e,f";
-const myArray = arr.split("|");
-console.log(myArray);
-
-
-
-
+    if(choice === "sunny") {
+para.textContent=
+"It is nice and sunny outside today. Wear shorts! Go to the beach, or the park, and get an ice cream."
+    }
+    else if (choice === "rainy"){
+  para.textContent=
+  "Rain is falling outside; take a rain coat and an umbrella, and don't stay out for too long.";
+  } 
+  else if (choice === "snowing") {
+    para.textContent =
+      "The snow is coming down — it is freezing! Best to stay in with a cup of hot chocolate, or go build a snowman.";
+  } 
+  else if (choice === "overcast") {
+    para.textContent =
+      "It isn't raining, but the sky is grey and gloomy; it could turn any minute, so take a rain coat just in case.";
+    }
+    else{
+        para.textContent = "";
+    }
+}
